@@ -1,1 +1,1 @@
-CAlendaroo Wiki
+Calendaroo Wiki
