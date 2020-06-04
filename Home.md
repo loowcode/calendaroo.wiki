@@ -1,1 +1,1 @@
-Welcome to the calendaroo wiki!
+Welcome to the Calendaroo wiki!
