@@ -4,3 +4,4 @@
   - [Redux State](https://github.com/jacopo1395/calendaroo/wiki/Redux-State)
       - App Status State
 	  - [Calendar State](https://github.com/jacopo1395/calendaroo/wiki/Calendar-State)
+  - [Redux Actions](https://github.com/jacopo1395/calendaroo/wiki/Redux-Actions)
